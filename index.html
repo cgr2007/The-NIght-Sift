@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#edf3f5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="An interactive, story-driven Applied Health study experience.">
+    <title>The Night Shift — Applied Health</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" data-action="home" aria-label="The Night Shift home">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>FIELD NOTES <span class="brand-divider">/</span> APPLIED HEALTH</span>
+        </a>
+        <div class="topbar-right">
+          <div class="streak-pill" aria-label="Your learning points">
+            <span aria-hidden="true">✦</span>
+            <span id="xp-count">0</span>
+            <span class="xp-label">XP</span>
+          </div>
+          <button class="icon-button" type="button" data-action="toggle-theme" aria-label="Toggle colour theme" title="Toggle colour theme">◐</button>
+        </div>
+      </header>
+
+      <main id="app" class="main-content" tabindex="-1"></main>
+
+      <footer class="site-footer">
+        <span>STUDY WITH CURIOSITY. CARE WITH COMPASSION.</span>
+        <span>Educational practice only · Follow current local policy and clinical supervision.</span>
+      </footer>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
